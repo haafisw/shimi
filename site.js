@@ -5,11 +5,7 @@
   const $$ = (s, r = document) => [...r.querySelectorAll(s)];
   const clamp = (v, a = 0, b = 1) => Math.min(b, Math.max(a, v));
   const ease = (t) => 1 - Math.pow(1 - t, 3);
-
-  // Phones: real app captures (they include their own status bar).
-  $$('.phone[data-img]').forEach((p) => {
-    p.innerHTML = `<div class="scr"><i class="di" aria-hidden="true"></i><img src="${p.dataset.img}" alt="${p.dataset.alt || 'Shimi on iPhone'}" loading="lazy" decoding="async"></div>`;
-  });
+  const nav = $('#nav');
 
   // New Year offer: switch on once the lower prices are live in the App Store. Ends by itself.
   const OFFER_LIVE = false;
@@ -103,11 +99,27 @@
       if (!video.muted) { video.currentTime = 0; video.play(); }
       $('#sndOff').hidden = !video.muted; $('#sndOn').hidden = video.muted;
       snd.setAttribute('aria-label', video.muted ? 'Turn sound on' : 'Turn sound off');
+      snd.setAttribute('aria-pressed', String(!video.muted));
     });
   }
 
-  // Nav glass after scrolling.
-  const nav = $('#nav');
+
+  // Menu (narrow screens): opens a panel, closes on Esc, link click or outside click.
+  const menuBtn = $('#menuBtn'), menu = $('#navLinks');
+  if (menuBtn && menu) {
+    const setMenu = (open, focusBtn) => {
+      nav.classList.toggle('open', open);
+      menuBtn.setAttribute('aria-expanded', String(open));
+      menuBtn.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+      if (open) $('a', menu).focus();
+      else if (focusBtn) menuBtn.focus();
+    };
+    menuBtn.addEventListener('click', () => setMenu(!nav.classList.contains('open')));
+    menu.addEventListener('click', (e) => { if (e.target.closest('a')) setMenu(false); });
+    document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && nav.classList.contains('open')) setMenu(false, true); });
+    document.addEventListener('click', (e) => { if (nav.classList.contains('open') && !nav.contains(e.target)) setMenu(false); });
+    matchMedia('(min-width: 901px)').addEventListener('change', (e) => { if (e.matches) setMenu(false); });
+  }
 
   // Story: the sharp picture is revealed as you scroll through the pinned section.
   const story = $('#how'), compare = $('#compare');
@@ -135,7 +147,7 @@
         let p;
         if (innerWidth > 900) { const r = story.getBoundingClientRect(); p = clamp(-r.top / (r.height - vh)); }
         else { const r = compare.getBoundingClientRect(); p = clamp((vh * .85 - r.top) / (vh * .6)); }
-        if (reduce) p = .5;
+        if (reduce) p = 1; // reduced motion: jump to the end state (the sharp photo)
         const k = ease(clamp(p / .9));
         compare.style.setProperty('--cut', `${(k * 100).toFixed(2)}%`);
       }
@@ -162,7 +174,7 @@
     $$('a[href^="#"]').forEach((a) => a.addEventListener('click', (e) => {
       const id = a.getAttribute('href'); if (id.length < 2) return;
       const t = $(id); if (!t) return;
-      e.preventDefault(); lenis.scrollTo(t, { offset: -40 });
+      e.preventDefault(); lenis.scrollTo(t, { offset: -(nav.offsetHeight + 16) });
     }));
   }
   const loop = (t) => { lenis?.raf(t); frame(); requestAnimationFrame(loop); };

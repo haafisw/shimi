@@ -4,33 +4,63 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Shimi: Every picture deserves to shine</title>
-<meta name="description" content="Shimi is a private AI photo and video studio for iPhone. Edit, repair and sharpen photos, cut videos to the beat and make your own wallpapers, all on your device.">
+<meta name="description" content="Shimi is a private AI photo and video studio for iPhone. Edit, repair and sharpen photos, cut videos to the beat and make wallpapers, all on your device.">
+<link rel="canonical" href="https://haafisw.github.io/shimi/">
+<meta name="apple-itunes-app" content="app-id=6837653323">
 <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#0c0c0e" media="(prefers-color-scheme: dark)">
 <meta property="og:title" content="Shimi: Every picture deserves to shine">
 <meta property="og:description" content="A private AI photo and video studio for iPhone. On your device, nothing uploaded.">
 <meta property="og:type" content="website">
+<meta property="og:site_name" content="Shimi">
 <meta property="og:url" content="https://haafisw.github.io/shimi/">
 <meta property="og:image" content="https://haafisw.github.io/shimi/assets/v18/share.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Shimi: Every picture deserves to shine">
 <meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Shimi: Every picture deserves to shine">
+<meta name="twitter:description" content="A private AI photo and video studio for iPhone. On your device, nothing uploaded.">
 <meta name="twitter:image" content="https://haafisw.github.io/shimi/assets/v18/share.jpg">
+<meta name="twitter:image:alt" content="Shimi: Every picture deserves to shine">
 <link rel="icon" type="image/png" sizes="32x32" href="assets/shimi-icon-32.png?v=2">
 <link rel="icon" type="image/png" sizes="64x64" href="assets/shimi-icon-64.png?v=2">
 <link rel="icon" type="image/png" sizes="192x192" href="assets/shimi-icon-192.png?v=2">
 <link rel="apple-touch-icon" sizes="180x180" href="assets/apple-touch-icon.png?v=2">
-<link rel="stylesheet" href="site.css?v=20261228">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "SoftwareApplication",
+ "name": "Shimi",
+ "description": "A private AI photo and video studio for iPhone. Edit, repair and sharpen photos, cut videos to the beat and make wallpapers, all on your device.",
+ "operatingSystem": "iOS",
+ "applicationCategory": "MultimediaApplication",
+ "url": "https://haafisw.github.io/shimi/",
+ "downloadUrl": "https://apps.apple.com/app/id6837653323",
+ "image": "https://haafisw.github.io/shimi/assets/v18/share.jpg",
+ "offers": {
+  "@type": "Offer",
+  "price": "0",
+  "priceCurrency": "USD"
+ }
+}
+</script>
+<link rel="stylesheet" href="site.css?v=20261229">
+<script>document.documentElement.classList.add('js')</script>
+<script src="assets/vendor/lenis.min.js" defer></script>
+<script src="site.js?v=20261229" defer></script>
 </head>
 <body>
+<a class="skip" href="#top">Skip to content</a>
 
 <header class="nav" id="nav">
   <div class="wrap">
     <a class="brand" href="#top"><img class="logo" src="assets/logo.png" alt="" width="28" height="28">Shimi</a>
-    <nav class="nav-links">
+    <nav class="nav-links" id="navLinks" aria-label="Sections">
       <a href="#new">New</a><a href="#how">How it works</a><a href="#features">Features</a><a href="#pricing">Pricing</a><a href="#privacy">Privacy</a><a href="#support">FAQ</a>
     </nav>
     <a class="btn btn-ink btn-sm" href="https://apps.apple.com/app/id6837653323" target="_blank" rel="noopener"><svg class="apple-logo" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M12.152 6.896c-.948 0-2.415-1.078-3.96-1.04-2.04.027-3.91 1.183-4.961 3.014-2.117 3.675-.546 9.103 1.519 12.09 1.013 1.454 2.208 3.09 3.792 3.039 1.52-.065 2.09-.987 3.935-.987 1.831 0 2.35.987 3.96.948 1.637-.026 2.676-1.48 3.676-2.948 1.156-1.688 1.636-3.325 1.662-3.415-.039-.013-3.182-1.221-3.22-4.857-.026-3.04 2.48-4.494 2.597-4.559-1.429-2.09-3.623-2.324-4.39-2.376-2-.156-3.675 1.09-4.61 1.09zM15.53 3.83c.843-1.012 1.4-2.427 1.245-3.83-1.207.052-2.662.805-3.532 1.818-.78.896-1.454 2.338-1.273 3.714 1.338.104 2.715-.688 3.559-1.701"/></svg>Get Shimi</a>
+    <button class="menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="navLinks" aria-label="Open menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true" focusable="false"><path class="m1" d="M4 8h16"/><path class="m2" d="M4 16h16"/></svg></button>
   </div>
 </header>
 
@@ -41,24 +71,24 @@
     </div>
     <div class="wrap">
       <img class="logo hero-logo" id="heroMark" src="assets/logo.png" alt="Shimi logo" width="96" height="96">
-      <h1 class="display words" data-words>Every picture deserves to <span class="accent">shine.</span></h1>
-      <p class="lede rv" style="--d:.35s">Edit, repair and sharpen your photos, cut your videos to the beat and make your own wallpapers. All of it happens on your iPhone.</p>
-      <div class="cta rv" style="--d:.5s">
+      <h1 class="display rise">Every picture deserves to <span class="accent">shine.</span></h1>
+      <p class="lede rise" style="--d:.05s">Edit, repair and sharpen your photos, cut your videos to the beat and make your own wallpapers. All of it happens on your iPhone.</p>
+      <div class="cta rise" style="--d:.1s">
         <a class="btn btn-ink" href="https://apps.apple.com/app/id6837653323" target="_blank" rel="noopener"><svg class="apple-logo" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M12.152 6.896c-.948 0-2.415-1.078-3.96-1.04-2.04.027-3.91 1.183-4.961 3.014-2.117 3.675-.546 9.103 1.519 12.09 1.013 1.454 2.208 3.09 3.792 3.039 1.52-.065 2.09-.987 3.935-.987 1.831 0 2.35.987 3.96.948 1.637-.026 2.676-1.48 3.676-2.948 1.156-1.688 1.636-3.325 1.662-3.415-.039-.013-3.182-1.221-3.22-4.857-.026-3.04 2.48-4.494 2.597-4.559-1.429-2.09-3.623-2.324-4.39-2.376-2-.156-3.675 1.09-4.61 1.09zM15.53 3.83c.843-1.012 1.4-2.427 1.245-3.83-1.207.052-2.662.805-3.532 1.818-.78.896-1.454 2.338-1.273 3.714 1.338.104 2.715-.688 3.559-1.701"/></svg>Download on the App Store</a>
         <a class="btn btn-ghost" href="#how">See how it works <span class="arr">→</span></a>
       </div>
-      <p class="note rv" style="--d:.6s">Free on iPhone · Mac coming soon · No account · Nothing uploaded</p>
+      <p class="note rise" style="--d:.15s">Free on iPhone · Mac coming soon · No account · Nothing uploaded</p>
     </div>
     <div class="stage" id="stage">
-      <div class="phone p-left" data-par="-0.10" data-img="assets/v18/pattern.jpg" data-alt="Pattern Maker with a kitten pattern"></div>
-      <div class="phone p-center" data-par="0" data-img="assets/v18/home.jpg" data-alt="Shimi home screen with every tool"></div>
-      <div class="phone p-right" data-par="-0.10" data-img="assets/v18/quality.jpg" data-alt="Enhance quality with before and after"></div>
+      <div class="phone p-left" data-par="-0.10"><div class="scr"><i class="di" aria-hidden="true"></i><picture><source type="image/avif" srcset="assets/v18/pattern-400.avif 400w, assets/v18/pattern.avif 780w" sizes="(max-width: 900px) 80vw, 330px"><source type="image/webp" srcset="assets/v18/pattern-400.webp 400w, assets/v18/pattern.webp 780w" sizes="(max-width: 900px) 80vw, 330px"><img src="assets/v18/pattern.jpg" alt="Pattern Maker with a kitten pattern" width="780" height="1694" loading="lazy" decoding="async"></picture></div></div>
+      <div class="phone p-center" data-par="0"><div class="scr"><i class="di" aria-hidden="true"></i><picture><source type="image/avif" srcset="assets/v18/home-400.avif 400w, assets/v18/home.avif 780w" sizes="(max-width: 900px) 80vw, 330px"><source type="image/webp" srcset="assets/v18/home-400.webp 400w, assets/v18/home.webp 780w" sizes="(max-width: 900px) 80vw, 330px"><img src="assets/v18/home.jpg" alt="Shimi home screen with every tool" width="780" height="1694" fetchpriority="high"></picture></div></div>
+      <div class="phone p-right" data-par="-0.10"><div class="scr"><i class="di" aria-hidden="true"></i><picture><source type="image/avif" srcset="assets/v18/quality-400.avif 400w, assets/v18/quality.avif 780w" sizes="(max-width: 900px) 80vw, 330px"><source type="image/webp" srcset="assets/v18/quality-400.webp 400w, assets/v18/quality.webp 780w" sizes="(max-width: 900px) 80vw, 330px"><img src="assets/v18/quality.jpg" alt="Enhance quality with before and after" width="780" height="1694" loading="lazy" decoding="async"></picture></div></div>
       <div class="chip" data-par="-0.22" style="left:calc(50% - 655px);top:540px">
-        <span class="ico pos"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.2 4.2L19 7"/></svg></span>
+        <span class="ico pos"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12.5l4.2 4.2L19 7"/></svg></span>
         <span><b>Up to 12× upscale</b><small>Sharper, colours kept</small></span>
       </div>
       <div class="chip" data-par="-0.30" style="left:calc(50% + 455px);top:250px">
-        <span class="ico peri"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="11" width="14" height="10" rx="3"/><path d="M8 11V8a4 4 0 018 0v3"/></svg></span>
+        <span class="ico peri"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="5" y="11" width="14" height="10" rx="3"/><path d="M8 11V8a4 4 0 018 0v3"/></svg></span>
         <span><b>On your device</b><small>Nothing uploaded</small></span>
       </div>
     </div>
@@ -66,10 +96,10 @@
 
   <section class="film-sec" id="film">
     <div class="film" id="film-frame">
-      <video id="filmVideo" src="assets/v18/shimi-film-1.8.mp4" poster="assets/v18/shimi-film-1.8.jpg" muted loop playsinline preload="metadata"></video>
-      <button class="sound" id="soundBtn" aria-label="Turn sound on">
-        <svg id="sndOff" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 5L6 9H3v6h3l5 4z"/><path d="M22 9l-6 6M16 9l6 6"/></svg>
-        <svg id="sndOn" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" hidden><path d="M11 5L6 9H3v6h3l5 4z"/><path d="M15.5 8.5a5 5 0 010 7M19 5a10 10 0 010 14"/></svg>
+      <video id="filmVideo" src="assets/v18/shimi-film-1.8.mp4" poster="assets/v18/shimi-film-1.8-1280.webp" width="1920" height="1080" muted loop playsinline preload="metadata"></video>
+      <button class="sound" id="soundBtn" type="button" aria-label="Turn sound on" aria-pressed="false">
+        <svg id="sndOff" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 5L6 9H3v6h3l5 4z"/><path d="M22 9l-6 6M16 9l6 6"/></svg>
+        <svg id="sndOn" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" hidden><path d="M11 5L6 9H3v6h3l5 4z"/><path d="M15.5 8.5a5 5 0 010 7M19 5a10 10 0 010 14"/></svg>
       </button>
     </div>
     <p class="film-cap rv">Shimi 1.8 in 15 seconds</p>
@@ -84,11 +114,11 @@
       </div>
     </div>
     <div class="patterns">
-      <img class="pat rv" style="--d:.12s" src="assets/v18/pattern-knit.jpg" alt="A blue knitted pattern with hearts and bows" loading="lazy">
-      <img class="pat rv" style="--d:.06s" src="assets/v18/pattern-winter.jpg" alt="A winter pattern with bears and candy canes" loading="lazy">
-      <div class="phone" data-img="assets/v18/pattern.jpg" data-alt="Pattern Maker with a kitten pattern"></div>
-      <img class="pat rv" style="--d:.06s" src="assets/v18/pattern-cupid.jpg" alt="A pattern made for Valentine's Day" loading="lazy">
-      <img class="pat rv" style="--d:.12s" src="assets/v18/pattern-puppy.jpg" alt="A puppy pattern" loading="lazy">
+      <picture><source type="image/avif" srcset="assets/v18/pattern-knit-300.avif 300w, assets/v18/pattern-knit.avif 600w" sizes="(max-width: 900px) 150px, 210px"><source type="image/webp" srcset="assets/v18/pattern-knit-300.webp 300w, assets/v18/pattern-knit.webp 600w" sizes="(max-width: 900px) 150px, 210px"><img class="pat rv" style="--d:.12s" src="assets/v18/pattern-knit.jpg" alt="A blue knitted pattern with hearts and bows" width="600" height="1303" loading="lazy" decoding="async"></picture>
+      <picture><source type="image/avif" srcset="assets/v18/pattern-winter-300.avif 300w, assets/v18/pattern-winter.avif 600w" sizes="(max-width: 900px) 150px, 210px"><source type="image/webp" srcset="assets/v18/pattern-winter-300.webp 300w, assets/v18/pattern-winter.webp 600w" sizes="(max-width: 900px) 150px, 210px"><img class="pat rv" style="--d:.06s" src="assets/v18/pattern-winter.jpg" alt="A winter pattern with bears and candy canes" width="600" height="1303" loading="lazy" decoding="async"></picture>
+      <div class="phone"><div class="scr"><i class="di" aria-hidden="true"></i><picture><source type="image/avif" srcset="assets/v18/pattern-400.avif 400w, assets/v18/pattern.avif 780w" sizes="300px"><source type="image/webp" srcset="assets/v18/pattern-400.webp 400w, assets/v18/pattern.webp 780w" sizes="300px"><img src="assets/v18/pattern.jpg" alt="Pattern Maker with a kitten pattern" width="780" height="1694" loading="lazy" decoding="async"></picture></div></div>
+      <picture><source type="image/avif" srcset="assets/v18/pattern-cupid-300.avif 300w, assets/v18/pattern-cupid.avif 600w" sizes="(max-width: 900px) 150px, 210px"><source type="image/webp" srcset="assets/v18/pattern-cupid-300.webp 300w, assets/v18/pattern-cupid.webp 600w" sizes="(max-width: 900px) 150px, 210px"><img class="pat rv" style="--d:.06s" src="assets/v18/pattern-cupid.jpg" alt="A pattern made for Valentine's Day" width="600" height="1303" loading="lazy" decoding="async"></picture>
+      <picture><source type="image/avif" srcset="assets/v18/pattern-puppy-300.avif 300w, assets/v18/pattern-puppy.avif 600w" sizes="(max-width: 900px) 150px, 210px"><source type="image/webp" srcset="assets/v18/pattern-puppy-300.webp 300w, assets/v18/pattern-puppy.webp 600w" sizes="(max-width: 900px) 150px, 210px"><img class="pat rv" style="--d:.12s" src="assets/v18/pattern-puppy.jpg" alt="A puppy pattern" width="600" height="1303" loading="lazy" decoding="async"></picture>
     </div>
     <div class="facts wrap rv"><span><b>8</b> layouts</span><span><b>17</b> backgrounds</span><span><b>4</b> shapes in one pattern</span></div>
   </section>
@@ -107,8 +137,8 @@
         </div>
       </div>
       <div class="compare rv" style="--d:.15s" id="compare">
-        <img src="assets/v18/light-after.jpg" alt="The photo after Shimi, brighter and clear" loading="lazy">
-        <img id="cmpBefore" src="assets/v18/light-before.jpg" alt="The same photo before, dark and dull" loading="lazy">
+        <picture><source type="image/avif" srcset="assets/v18/light-after-640.avif 640w, assets/v18/light-after.avif 1080w" sizes="(max-width: 900px) 92vw, 560px"><source type="image/webp" srcset="assets/v18/light-after-640.webp 640w, assets/v18/light-after.webp 1080w" sizes="(max-width: 900px) 92vw, 560px"><img src="assets/v18/light-after.jpg" alt="The photo after Shimi, brighter and clear" width="1080" height="1156" loading="lazy" decoding="async"></picture>
+        <picture id="cmpBefore"><source type="image/avif" srcset="assets/v18/light-before-640.avif 640w, assets/v18/light-before.avif 1080w" sizes="(max-width: 900px) 92vw, 560px"><source type="image/webp" srcset="assets/v18/light-before-640.webp 640w, assets/v18/light-before.webp 1080w" sizes="(max-width: 900px) 92vw, 560px"><img src="assets/v18/light-before.jpg" alt="The same photo before, dark and dull" width="1080" height="1156" loading="lazy" decoding="async"></picture>
         <i id="cmpLine"></i>
         <span class="cmp-tag l">After</span><span class="cmp-tag r">Before</span>
       </div>
@@ -128,13 +158,13 @@
           <h3>A full Photo Editor, free.</h3>
           <p>24 filters shown on your own photo, 16 adjustments, text, stickers, drawing and six lighting styles. Undo any step.</p>
           <div class="plats"><span>Filters</span><span>Adjust</span><span>Text</span><span>Lighting</span></div>
-          <div class="shot"><img src="assets/v18/editor.jpg" alt="Photo Editor with film filters" loading="lazy"></div>
+          <div class="shot"><picture><source type="image/avif" srcset="assets/v18/editor-400.avif 400w, assets/v18/editor.avif 780w" sizes="(max-width: 900px) 190px, 230px"><source type="image/webp" srcset="assets/v18/editor-400.webp 400w, assets/v18/editor.webp 780w" sizes="(max-width: 900px) 190px, 230px"><img src="assets/v18/editor.jpg" alt="Photo Editor with film filters" width="780" height="1694" loading="lazy" decoding="async"></picture></div>
         </article>
         <article class="tile t-2 dark tall rv" style="--d:.08s">
           <span class="ico" style="background:rgba(255,255,255,.12)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18V6l10-2v12"/><circle cx="6.5" cy="18" r="2.5"/><circle cx="16.5" cy="16" r="2.5"/></svg></span>
           <h3>Beat Cut.</h3>
           <p>Add a song. Shimi cuts your clips to the music in one tap.</p>
-          <div class="shot"><img src="assets/v18/beatcut.jpg" alt="Beat Cut in Video Studio" loading="lazy"></div>
+          <div class="shot"><picture><source type="image/avif" srcset="assets/v18/beatcut-400.avif 400w, assets/v18/beatcut.avif 780w" sizes="(max-width: 900px) 190px, 230px"><source type="image/webp" srcset="assets/v18/beatcut-400.webp 400w, assets/v18/beatcut.webp 780w" sizes="(max-width: 900px) 190px, 230px"><img src="assets/v18/beatcut.jpg" alt="Beat Cut in Video Studio" width="780" height="1694" loading="lazy" decoding="async"></picture></div>
         </article>
         <article class="tile t-2 peri rv">
           <span class="ico" style="background:rgba(255,255,255,.2)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9V4h5M20 15v5h-5M4 4l6 6M20 20l-6-6"/></svg></span>
@@ -147,7 +177,7 @@
           <h3>Video Studio.</h3>
           <p>Cut, reorder and add text, sound and transitions on a real timeline. Speed curves from 0.1× to 10×.</p>
           <p class="more">Export at 1080p and 60 fps for free, with no watermark.</p>
-          <div class="shot"><img src="assets/v18/video.jpg" alt="Video Studio with a fade between two clips" loading="lazy"></div>
+          <div class="shot"><picture><source type="image/avif" srcset="assets/v18/video-400.avif 400w, assets/v18/video.avif 780w" sizes="(max-width: 900px) 190px, 230px"><source type="image/webp" srcset="assets/v18/video-400.webp 400w, assets/v18/video.webp 780w" sizes="(max-width: 900px) 190px, 230px"><img src="assets/v18/video.jpg" alt="Video Studio with a fade between two clips" width="780" height="1694" loading="lazy" decoding="async"></picture></div>
         </article>
         <article class="tile t-3 rv">
           <span class="ico peri"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19L15 9M14 4v3M19 9h-3M18 5l-2 2M9 5v2M19 14h-2"/></svg></span>
@@ -183,14 +213,14 @@
   <section class="sec" style="padding-top:60px;padding-bottom:80px">
     <div class="wrap"><div class="sec-head" style="margin-bottom:30px"><p class="eyebrow rv">A closer look</p><h2 class="display rv" style="--d:.08s">Made with care.</h2></div></div>
     <div class="rail" id="rail">
-      <figure class="rv" style="--d:0.00s"><div class="phone" data-img="assets/v18/home.jpg" data-alt="Shimi home screen with every tool"></div><figcaption>Every tool, one tap away</figcaption></figure>
-      <figure class="rv" style="--d:0.06s"><div class="phone" data-img="assets/v18/repair.jpg" data-alt="Repair Pro with before and after"></div><figcaption>Light, blur and noise, fixed</figcaption></figure>
-      <figure class="rv" style="--d:0.12s"><div class="phone" data-img="assets/v18/editor.jpg" data-alt="Photo Editor with film filters"></div><figcaption>Filters on your own photo</figcaption></figure>
-      <figure class="rv" style="--d:0.18s"><div class="phone" data-img="assets/v18/eraser.jpg" data-alt="Eraser painting over a boat"></div><figcaption>Paint it, and it is gone</figcaption></figure>
-      <figure class="rv" style="--d:0.24s"><div class="phone" data-img="assets/v18/speed.jpg" data-alt="Speed curves in Video Studio"></div><figcaption>Speed curves</figcaption></figure>
-      <figure class="rv" style="--d:0.30s"><div class="phone" data-img="assets/v18/beatcut.jpg" data-alt="Beat Cut with a song"></div><figcaption>Cut to the beat</figcaption></figure>
-      <figure class="rv" style="--d:0.30s"><div class="phone" data-img="assets/v18/cutout.jpg" data-alt="Remove background"></div><figcaption>Just you, no background</figcaption></figure>
-      <figure class="rv" style="--d:0.30s"><div class="phone" data-img="assets/v18/wallpaper.jpg" data-alt="Wallpaper with the lock screen clock"></div><figcaption>Wallpapers that fit</figcaption></figure>
+      <figure class="rv" style="--d:0.00s"><div class="phone"><div class="scr"><i class="di" aria-hidden="true"></i><picture><source type="image/avif" srcset="assets/v18/home-400.avif 400w, assets/v18/home.avif 780w" sizes="300px"><source type="image/webp" srcset="assets/v18/home-400.webp 400w, assets/v18/home.webp 780w" sizes="300px"><img src="assets/v18/home.jpg" alt="Shimi home screen with every tool" width="780" height="1694" loading="lazy" decoding="async"></picture></div></div><figcaption>Every tool, one tap away</figcaption></figure>
+      <figure class="rv" style="--d:0.06s"><div class="phone"><div class="scr"><i class="di" aria-hidden="true"></i><picture><source type="image/avif" srcset="assets/v18/repair-400.avif 400w, assets/v18/repair.avif 780w" sizes="300px"><source type="image/webp" srcset="assets/v18/repair-400.webp 400w, assets/v18/repair.webp 780w" sizes="300px"><img src="assets/v18/repair.jpg" alt="Repair Pro with before and after" width="780" height="1694" loading="lazy" decoding="async"></picture></div></div><figcaption>Light, blur and noise, fixed</figcaption></figure>
+      <figure class="rv" style="--d:0.12s"><div class="phone"><div class="scr"><i class="di" aria-hidden="true"></i><picture><source type="image/avif" srcset="assets/v18/editor-400.avif 400w, assets/v18/editor.avif 780w" sizes="300px"><source type="image/webp" srcset="assets/v18/editor-400.webp 400w, assets/v18/editor.webp 780w" sizes="300px"><img src="assets/v18/editor.jpg" alt="Photo Editor with film filters" width="780" height="1694" loading="lazy" decoding="async"></picture></div></div><figcaption>Filters on your own photo</figcaption></figure>
+      <figure class="rv" style="--d:0.18s"><div class="phone"><div class="scr"><i class="di" aria-hidden="true"></i><picture><source type="image/avif" srcset="assets/v18/eraser-400.avif 400w, assets/v18/eraser.avif 780w" sizes="300px"><source type="image/webp" srcset="assets/v18/eraser-400.webp 400w, assets/v18/eraser.webp 780w" sizes="300px"><img src="assets/v18/eraser.jpg" alt="Eraser painting over a boat" width="780" height="1694" loading="lazy" decoding="async"></picture></div></div><figcaption>Paint it, and it is gone</figcaption></figure>
+      <figure class="rv" style="--d:0.24s"><div class="phone"><div class="scr"><i class="di" aria-hidden="true"></i><picture><source type="image/avif" srcset="assets/v18/speed-400.avif 400w, assets/v18/speed.avif 780w" sizes="300px"><source type="image/webp" srcset="assets/v18/speed-400.webp 400w, assets/v18/speed.webp 780w" sizes="300px"><img src="assets/v18/speed.jpg" alt="Speed curves in Video Studio" width="780" height="1694" loading="lazy" decoding="async"></picture></div></div><figcaption>Speed curves</figcaption></figure>
+      <figure class="rv" style="--d:0.30s"><div class="phone"><div class="scr"><i class="di" aria-hidden="true"></i><picture><source type="image/avif" srcset="assets/v18/beatcut-400.avif 400w, assets/v18/beatcut.avif 780w" sizes="300px"><source type="image/webp" srcset="assets/v18/beatcut-400.webp 400w, assets/v18/beatcut.webp 780w" sizes="300px"><img src="assets/v18/beatcut.jpg" alt="Beat Cut with a song" width="780" height="1694" loading="lazy" decoding="async"></picture></div></div><figcaption>Cut to the beat</figcaption></figure>
+      <figure class="rv" style="--d:0.30s"><div class="phone"><div class="scr"><i class="di" aria-hidden="true"></i><picture><source type="image/avif" srcset="assets/v18/cutout-400.avif 400w, assets/v18/cutout.avif 780w" sizes="300px"><source type="image/webp" srcset="assets/v18/cutout-400.webp 400w, assets/v18/cutout.webp 780w" sizes="300px"><img src="assets/v18/cutout.jpg" alt="Remove background" width="780" height="1694" loading="lazy" decoding="async"></picture></div></div><figcaption>Just you, no background</figcaption></figure>
+      <figure class="rv" style="--d:0.30s"><div class="phone"><div class="scr"><i class="di" aria-hidden="true"></i><picture><source type="image/avif" srcset="assets/v18/wallpaper-400.avif 400w, assets/v18/wallpaper.avif 780w" sizes="300px"><source type="image/webp" srcset="assets/v18/wallpaper-400.webp 400w, assets/v18/wallpaper.webp 780w" sizes="300px"><img src="assets/v18/wallpaper.jpg" alt="Wallpaper with the lock screen clock" width="780" height="1694" loading="lazy" decoding="async"></picture></div></div><figcaption>Wallpapers that fit</figcaption></figure>
     </div>
   </section>
 
@@ -233,6 +263,7 @@
           <ul class="plan-list"><li>Everything in Monthly</li><li>Pay once, no renewals</li><li>On every iPhone with your Apple Account</li><li>No subscription to manage</li></ul>
         </article>
       </div>
+      <div class="cta plan-cta rv"><a class="btn btn-ink" href="https://apps.apple.com/app/id6837653323" target="_blank" rel="noopener"><svg class="apple-logo" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M12.152 6.896c-.948 0-2.415-1.078-3.96-1.04-2.04.027-3.91 1.183-4.961 3.014-2.117 3.675-.546 9.103 1.519 12.09 1.013 1.454 2.208 3.09 3.792 3.039 1.52-.065 2.09-.987 3.935-.987 1.831 0 2.35.987 3.96.948 1.637-.026 2.676-1.48 3.676-2.948 1.156-1.688 1.636-3.325 1.662-3.415-.039-.013-3.182-1.221-3.22-4.857-.026-3.04 2.48-4.494 2.597-4.559-1.429-2.09-3.623-2.324-4.39-2.376-2-.156-3.675 1.09-4.61 1.09zM15.53 3.83c.843-1.012 1.4-2.427 1.245-3.83-1.207.052-2.662.805-3.532 1.818-.78.896-1.454 2.338-1.273 3.714 1.338.104 2.715-.688 3.559-1.701"/></svg>Download on the App Store</a></div>
       <p class="plan-note rv">Available now on the App Store. Prices are in US dollars, and the App Store shows your local price. Weekly, Monthly and Yearly renew automatically unless cancelled at least 24 hours before the period ends.</p>
     </div>
   </section>
@@ -286,7 +317,5 @@
   </div>
 </footer>
 
-<script src="https://unpkg.com/lenis@1.1.13/dist/lenis.min.js"></script>
-<script src="site.js?v=20261228"></script>
 </body>
 </html>
