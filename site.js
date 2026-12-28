@@ -103,6 +103,23 @@
   }
 
 
+  // Menu (narrow screens): opens a panel, closes on Esc, link click or outside click.
+  const menuBtn = $('#menuBtn'), menu = $('#navLinks');
+  if (menuBtn && menu) {
+    const setMenu = (open, focusBtn) => {
+      nav.classList.toggle('open', open);
+      menuBtn.setAttribute('aria-expanded', String(open));
+      menuBtn.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+      if (open) $('a', menu).focus();
+      else if (focusBtn) menuBtn.focus();
+    };
+    menuBtn.addEventListener('click', () => setMenu(!nav.classList.contains('open')));
+    menu.addEventListener('click', (e) => { if (e.target.closest('a')) setMenu(false); });
+    document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && nav.classList.contains('open')) setMenu(false, true); });
+    document.addEventListener('click', (e) => { if (nav.classList.contains('open') && !nav.contains(e.target)) setMenu(false); });
+    matchMedia('(min-width: 901px)').addEventListener('change', (e) => { if (e.matches) setMenu(false); });
+  }
+
   // Story: the sharp picture is revealed as you scroll through the pinned section.
   const story = $('#how'), compare = $('#compare');
 
