@@ -11,6 +11,19 @@
     p.innerHTML = `<div class="scr"><i class="di" aria-hidden="true"></i><img src="${p.dataset.img}" alt="${p.dataset.alt || 'Shimi on iPhone'}" loading="lazy" decoding="async"></div>`;
   });
 
+  // New Year offer: switch on once the lower prices are live in the App Store. Ends by itself.
+  const OFFER_LIVE = false;
+  if (OFFER_LIVE && Date.now() < new Date(2027, 1, 1).getTime()) {
+    $$('[data-offer]').forEach((el) => {
+      const old = el.textContent;
+      el.textContent = el.dataset.offer;
+      if (el.classList.contains('price')) {
+        const was = document.createElement('s'); was.className = 'was'; was.textContent = old;
+        was.setAttribute('aria-label', `Before, ${old}`); el.append(was);
+      }
+    });
+  }
+
   // Headline words rise one by one.
   $$('[data-words]').forEach((h) => {
     const walk = (node) => {
@@ -97,7 +110,7 @@
   const nav = $('#nav');
 
   // Story: the sharp picture is revealed as you scroll through the pinned section.
-  const story = $('#how'), compare = $('#compare'), cScale = $('#cScale'), cWidth = $('#cWidth');
+  const story = $('#how'), compare = $('#compare');
 
   // Scroll-linked frame.
   const stage = $('#stage'), par = $$('[data-par]'), mac = $('#macShot');
@@ -125,8 +138,6 @@
         if (reduce) p = .5;
         const k = ease(clamp(p / .9));
         compare.style.setProperty('--cut', `${(k * 100).toFixed(2)}%`);
-        cScale.textContent = `${Math.max(1, Math.round(k * 12))}×`;
-        cWidth.textContent = fmt(Math.round(640 * Math.max(1, Math.round(k * 12))));
       }
 
       if (!reduce && film) {

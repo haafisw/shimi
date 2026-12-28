@@ -296,3 +296,30 @@ footer nav { display: flex; gap: 22px; } footer a:hover { color: var(--ink); }
 .apple-logo { width: 1.15em; height: 1.15em; flex: none; transform: translateY(-.07em); }
 .btn-sm .apple-logo { width: 1.05em; height: 1.05em; }
 .btn-sm:has(.apple-logo) { gap: 6px; }
+
+/* 1.8 */
+.new-sec { overflow: clip; }
+.patterns { display: flex; justify-content: center; align-items: center; gap: 26px; padding: 0 24px; }
+.patterns .phone { position: relative; flex: none; --pw: 300px; z-index: 2; }
+.pat { flex: none; width: 210px; aspect-ratio: 1320 / 2868; object-fit: cover; border-radius: 34px; box-shadow: 0 0 0 1px var(--line), 0 40px 80px -34px rgba(120,30,70,.45); }
+.pat:first-child, .pat:last-child { width: 180px; }
+.facts { display: flex; justify-content: center; flex-wrap: wrap; gap: 14px 44px; margin-top: 56px; color: var(--mute); }
+.facts b { color: var(--ink); font-size: 26px; letter-spacing: -.03em; margin-right: 4px; }
+.compare { aspect-ratio: 1080 / 1156; width: min(100%, calc(76vh * 1080 / 1156)); justify-self: center; }
+.tile .more { margin-top: 14px; color: var(--ink2); font-weight: 600; }
+.tile.t-4 { min-height: 420px; }
+.tile.t-4 p, .tile.t-4 h3, .tile.t-4 .plats { max-width: min(34ch, calc(100% - 270px)); }
+.tile.tall .shot { left: 50%; right: auto; top: 236px; width: 200px; margin-left: -100px; }
+.plan .sub.quiet { color: var(--mute); font-weight: 500; }
+.plan .was { margin-left: 8px; font-size: 19px; font-weight: 600; letter-spacing: -.02em; color: var(--mute); text-decoration: line-through; text-decoration-color: var(--peri); }
+@media (max-width: 900px) {
+  .patterns { gap: 16px; }
+  .patterns .phone { --pw: min(250px, 62vw); }
+  .pat { width: 150px; border-radius: 26px; }
+  .compare { width: min(100%, 460px); }
+  .tile.t-4 { min-height: 0; }
+  .tile.t-4 p, .tile.t-4 h3, .tile.t-4 .plats { max-width: none; }
+  .tile.tall .shot { left: auto; margin-left: auto; }
+}
+.tile.t-3, .tile.t-2:not(.tall):not(.peri) { min-height: 0; }
+.tile.t-2:not(.tall) p { max-width: none; }
