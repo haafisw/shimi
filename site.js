@@ -5,11 +5,7 @@
   const $$ = (s, r = document) => [...r.querySelectorAll(s)];
   const clamp = (v, a = 0, b = 1) => Math.min(b, Math.max(a, v));
   const ease = (t) => 1 - Math.pow(1 - t, 3);
-
-  // Phones: real app captures (they include their own status bar).
-  $$('.phone[data-img]').forEach((p) => {
-    p.innerHTML = `<div class="scr"><i class="di" aria-hidden="true"></i><img src="${p.dataset.img}" alt="${p.dataset.alt || 'Shimi on iPhone'}" loading="lazy" decoding="async"></div>`;
-  });
+  const nav = $('#nav');
 
   // New Year offer: switch on once the lower prices are live in the App Store. Ends by itself.
   const OFFER_LIVE = false;
@@ -106,8 +102,6 @@
     });
   }
 
-  // Nav glass after scrolling.
-  const nav = $('#nav');
 
   // Story: the sharp picture is revealed as you scroll through the pinned section.
   const story = $('#how'), compare = $('#compare');
@@ -162,7 +156,7 @@
     $$('a[href^="#"]').forEach((a) => a.addEventListener('click', (e) => {
       const id = a.getAttribute('href'); if (id.length < 2) return;
       const t = $(id); if (!t) return;
-      e.preventDefault(); lenis.scrollTo(t, { offset: -40 });
+      e.preventDefault(); lenis.scrollTo(t, { offset: -(nav.offsetHeight + 16) });
     }));
   }
   const loop = (t) => { lenis?.raf(t); frame(); requestAnimationFrame(loop); };
