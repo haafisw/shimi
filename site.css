@@ -10,7 +10,7 @@
   /* Brand tokens: change these to restyle the site. Values match the original design. */
   --accent: var(--peri); --accent-2: var(--peri2); --accent-deep: var(--peri-deep);
   --accent-gradient: linear-gradient(110deg, var(--peri2), var(--peri) 55%, var(--peri-deep));
-  --accent-fill: linear-gradient(150deg, var(--peri2), var(--peri-deep));
+  --accent-fill: linear-gradient(150deg, #ff6ba1, var(--peri-deep)); /* top stop slightly deeper than --peri2 so the white heading and 12× reach 3:1 */
   --tint: 120,30,70; /* shadow tint, used as rgba(var(--tint), a) */
   --bg: var(--page); --surface: var(--card); --muted: var(--mute); --radius: var(--r);
   --font-body: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Inter", system-ui, sans-serif;
