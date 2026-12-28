@@ -51,6 +51,7 @@
 <script src="site.js?v=20261229" defer></script>
 </head>
 <body>
+<a class="skip" href="#top">Skip to content</a>
 
 <header class="nav" id="nav">
   <div class="wrap">
@@ -83,11 +84,11 @@
       <div class="phone p-center" data-par="0"><div class="scr"><i class="di" aria-hidden="true"></i><picture><source type="image/avif" srcset="assets/v18/home-400.avif 400w, assets/v18/home.avif 780w" sizes="(max-width: 900px) 80vw, 330px"><source type="image/webp" srcset="assets/v18/home-400.webp 400w, assets/v18/home.webp 780w" sizes="(max-width: 900px) 80vw, 330px"><img src="assets/v18/home.jpg" alt="Shimi home screen with every tool" width="780" height="1694" fetchpriority="high"></picture></div></div>
       <div class="phone p-right" data-par="-0.10"><div class="scr"><i class="di" aria-hidden="true"></i><picture><source type="image/avif" srcset="assets/v18/quality-400.avif 400w, assets/v18/quality.avif 780w" sizes="(max-width: 900px) 80vw, 330px"><source type="image/webp" srcset="assets/v18/quality-400.webp 400w, assets/v18/quality.webp 780w" sizes="(max-width: 900px) 80vw, 330px"><img src="assets/v18/quality.jpg" alt="Enhance quality with before and after" width="780" height="1694" loading="lazy" decoding="async"></picture></div></div>
       <div class="chip" data-par="-0.22" style="left:calc(50% - 655px);top:540px">
-        <span class="ico pos"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.2 4.2L19 7"/></svg></span>
+        <span class="ico pos"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12.5l4.2 4.2L19 7"/></svg></span>
         <span><b>Up to 12× upscale</b><small>Sharper, colours kept</small></span>
       </div>
       <div class="chip" data-par="-0.30" style="left:calc(50% + 455px);top:250px">
-        <span class="ico peri"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="11" width="14" height="10" rx="3"/><path d="M8 11V8a4 4 0 018 0v3"/></svg></span>
+        <span class="ico peri"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="5" y="11" width="14" height="10" rx="3"/><path d="M8 11V8a4 4 0 018 0v3"/></svg></span>
         <span><b>On your device</b><small>Nothing uploaded</small></span>
       </div>
     </div>
@@ -96,9 +97,9 @@
   <section class="film-sec" id="film">
     <div class="film" id="film-frame">
       <video id="filmVideo" src="assets/v18/shimi-film-1.8.mp4" poster="assets/v18/shimi-film-1.8-1280.webp" width="1920" height="1080" muted loop playsinline preload="metadata"></video>
-      <button class="sound" id="soundBtn" aria-label="Turn sound on">
-        <svg id="sndOff" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 5L6 9H3v6h3l5 4z"/><path d="M22 9l-6 6M16 9l6 6"/></svg>
-        <svg id="sndOn" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" hidden><path d="M11 5L6 9H3v6h3l5 4z"/><path d="M15.5 8.5a5 5 0 010 7M19 5a10 10 0 010 14"/></svg>
+      <button class="sound" id="soundBtn" type="button" aria-label="Turn sound on" aria-pressed="false">
+        <svg id="sndOff" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 5L6 9H3v6h3l5 4z"/><path d="M22 9l-6 6M16 9l6 6"/></svg>
+        <svg id="sndOn" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" hidden><path d="M11 5L6 9H3v6h3l5 4z"/><path d="M15.5 8.5a5 5 0 010 7M19 5a10 10 0 010 14"/></svg>
       </button>
     </div>
     <p class="film-cap rv">Shimi 1.8 in 15 seconds</p>
@@ -262,6 +263,7 @@
           <ul class="plan-list"><li>Everything in Monthly</li><li>Pay once, no renewals</li><li>On every iPhone with your Apple Account</li><li>No subscription to manage</li></ul>
         </article>
       </div>
+      <div class="cta plan-cta rv"><a class="btn btn-ink" href="https://apps.apple.com/app/id6837653323" target="_blank" rel="noopener"><svg class="apple-logo" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M12.152 6.896c-.948 0-2.415-1.078-3.96-1.04-2.04.027-3.91 1.183-4.961 3.014-2.117 3.675-.546 9.103 1.519 12.09 1.013 1.454 2.208 3.09 3.792 3.039 1.52-.065 2.09-.987 3.935-.987 1.831 0 2.35.987 3.96.948 1.637-.026 2.676-1.48 3.676-2.948 1.156-1.688 1.636-3.325 1.662-3.415-.039-.013-3.182-1.221-3.22-4.857-.026-3.04 2.48-4.494 2.597-4.559-1.429-2.09-3.623-2.324-4.39-2.376-2-.156-3.675 1.09-4.61 1.09zM15.53 3.83c.843-1.012 1.4-2.427 1.245-3.83-1.207.052-2.662.805-3.532 1.818-.78.896-1.454 2.338-1.273 3.714 1.338.104 2.715-.688 3.559-1.701"/></svg>Download on the App Store</a></div>
       <p class="plan-note rv">Available now on the App Store. Prices are in US dollars, and the App Store shows your local price. Weekly, Monthly and Yearly renew automatically unless cancelled at least 24 hours before the period ends.</p>
     </div>
   </section>

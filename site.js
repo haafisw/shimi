@@ -99,6 +99,7 @@
       if (!video.muted) { video.currentTime = 0; video.play(); }
       $('#sndOff').hidden = !video.muted; $('#sndOn').hidden = video.muted;
       snd.setAttribute('aria-label', video.muted ? 'Turn sound on' : 'Turn sound off');
+      snd.setAttribute('aria-pressed', String(!video.muted));
     });
   }
 
