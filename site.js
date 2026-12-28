@@ -135,7 +135,7 @@
         let p;
         if (innerWidth > 900) { const r = story.getBoundingClientRect(); p = clamp(-r.top / (r.height - vh)); }
         else { const r = compare.getBoundingClientRect(); p = clamp((vh * .85 - r.top) / (vh * .6)); }
-        if (reduce) p = .5;
+        if (reduce) p = 1; // reduced motion: jump to the end state (the sharp photo)
         const k = ease(clamp(p / .9));
         compare.style.setProperty('--cut', `${(k * 100).toFixed(2)}%`);
       }
